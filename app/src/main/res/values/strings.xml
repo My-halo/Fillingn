@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Turborepo</string>
+    <string name="hero_headline">Make ship happen</string>
+    <string name="hero_subtitle">Turborepo is the build system for JavaScript and TypeScript codebases</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_devtools">Devtools</string>
+    <string name="nav_docs">Docs</string>
+    <string name="nav_api">API</string>
+    <string name="nav_blog">Blog</string>
+    <string name="cd_hero_banner">Turborepo distributed build system illustration</string>
+    <string name="cd_remote_cache_banner">Remote caching architecture diagram</string>
+    <string name="cd_copy_command">Copy command</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

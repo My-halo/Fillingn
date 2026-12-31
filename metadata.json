@@ -1,0 +1,6 @@
+{
+  "name": "Turborepo",
+  "description": "Turborepo companion app featuring interactive package and task graph Devtools, documentation, Remote Cache OpenAPI explorer, release blog, and showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
